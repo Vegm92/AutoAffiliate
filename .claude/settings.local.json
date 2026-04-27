@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Read(/C:\\Users/**)",
+      "Read(/C:\\Users\\victo\\.claude/**)",
+      "Read(/C:\\c\\Users\\victo/**)",
+      "Read(/C:\\c\\Users\\victo/**)",
+      "Bash(cat:*)",
+      "Read(/C:\\Users\\victo\\.claude\\agents/**)",
+      "Read(/C:\\Users\\victo\\.claude\\agents/**)",
+      "Read(/C:\\Users\\victo\\.claude\\commands/**)",
+      "Read(/C:\\Users\\victo\\.claude\\agents/**)",
+      "Bash(npm install)",
+      "Bash(npm run dev)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": [],
+    "additionalDirectories": [
+      "C:\\c\\Users\\victo\\.claude"
+    ]
+  }
+}
